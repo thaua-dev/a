@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Bem-vindo ao site do Joãozinho Gameplay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="welcome">
+        <h1>Bem-vindo ao site do Joãozinho Gameplay!</h1>
+        <p>Prepare-se para zoar muito 😂</p>
+        <div class="animes">
+            <img src="089875.jpg" alt="Naruto" class="anime-img">
+            <img src="images.png" alt="One Piece" class="anime-img">
+            <img src="images.jfif" alt="Dragon Ball" class="anime-img">
+        </div>
+        <button onclick="acessarSite()">Acessar Site</button>
+    </div>
+
+    <div class="conteudo" id="conteudo" style="display:none;">
+        <h2>Sobre o Joãozinho Gameplay</h2>
+        <img src="WhatsApp Image 2025-09-20 at 20.35.29.jpeg" alt="Foto zoada" class="zoada-img">
+        <ul>
+            <li>Gosta de carros 🚗</li>
+            <li>Fã de Minecraft 🟩</li>
+            <li>Curte anime 🍥</li>
+            <li>Quer uma namorada pra jogar Minecraft com ele 😂</li>
+        </ul>
+        <p><strong>Celular:</strong> (31) 9650-7412</p>
+        <h3>Questionário para candidatas</h3>
+        <form>
+            <label>Seu nome:</label><br>
+            <input type="text" name="nome"><br>
+            <label>Você joga Minecraft?</label><br>
+            <select name="minecraft">
+                <option>Sim</option>
+                <option>Não</option>
+            </select><br>
+            <label>Qual seu anime favorito?</label><br>
+            <input type="text" name="anime"><br>
+            <label>Por que você merece jogar com ele?</label><br>
+            <textarea name="motivo"></textarea><br>
+            <button type="submit">Enviar candidatura</button>
+        </form>
+    </div>
+
+    <script>
+        function acessarSite() {
+            document.querySelector('.welcome').style.display = 'none';
+            document.getElementById('conteudo').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
